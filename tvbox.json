@@ -1,0 +1,914 @@
+{
+ "spider": "https://raw.githubusercontent.com/fun-lovers/tvbox/main/custom_spider.jar;md5;03ec1640a7bad508feabc93840291a14",
+ "wallpaper": "",
+ "sites": [
+  {
+   "key": "panconfig",
+   "name": "网盘统一配置",
+   "type": 3,
+   "api": "csp_PanConfig",
+   "ext": {
+    "site": ""
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "bili",
+   "name": "哔哩哔哩",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": {
+    "quality": 80
+   },
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "bililive",
+   "name": "B站直播",
+   "type": 3,
+   "api": "csp_BiliLive",
+   "ext": {
+    "cookie": ""
+   },
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "bilipgc",
+   "name": "B站番剧影视",
+   "type": 3,
+   "api": "csp_BiliPgc",
+   "ext": {
+    "quality": 80,
+    "cookie": ""
+   },
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "acfun",
+   "name": "ACFun",
+   "type": 3,
+   "api": "csp_ACFun",
+   "ext": {
+    "cookie": ""
+   },
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "douyu",
+   "name": "斗鱼直播",
+   "type": 3,
+   "api": "csp_Douyu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "huya",
+   "name": "虎牙直播",
+   "type": 3,
+   "api": "csp_Huya",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "kugou",
+   "name": "酷狗音乐",
+   "type": 3,
+   "api": "csp_Kugou",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "kuwo",
+   "name": "Kuwo",
+   "type": 3,
+   "api": "csp_Kuwo",
+   "ext": {
+    "site": "http://wapi.kuwo.cn"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "qingtingfm",
+   "name": "QingtingFM",
+   "type": 3,
+   "api": "csp_QingtingFM",
+   "ext": {
+    "site": "https://www.qtfm.cn"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "hongguo",
+   "name": "HongGuo",
+   "type": 3,
+   "api": "csp_HongGuo",
+   "ext": {
+    "site": "https://hongguoduanju.com"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "maccms",
+   "name": "MacCms采集(豪华资源)",
+   "type": 3,
+   "api": "csp_MacCms",
+   "ext": "https://hhzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "wogg",
+   "name": "玩偶哥哥",
+   "type": 3,
+   "api": "csp_Wogg",
+   "ext": {
+    "site": "https://www.wogg.net"
+   },
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "seedhub",
+   "name": "SeedHub",
+   "type": 3,
+   "api": "csp_SeedHub",
+   "ext": {
+    "site": "https://sidhub.cc"
+   },
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "libvio",
+   "name": "立播",
+   "type": 3,
+   "api": "csp_Libvio",
+   "ext": {
+    "site": [
+     "https://libvio.host",
+     "https://www.libvio.to",
+     "https://libviobd.com"
+    ]
+   },
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "dm84",
+   "name": "动漫巴士",
+   "type": 3,
+   "api": "csp_Dm84",
+   "ext": "https://dm84.tv",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "cz",
+   "name": "厂长资源",
+   "type": 3,
+   "api": "csp_Cz",
+   "ext": {
+    "site": "https://www.4kcz.com",
+    "cookie": ""
+   },
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "pansou",
+   "name": "PanSou",
+   "type": 3,
+   "api": "csp_PanSou",
+   "ext": {
+    "site": "https://www.tianyiso.com"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "push",
+   "name": "推送",
+   "type": 3,
+   "api": "csp_Push",
+   "ext": {
+    "urls": []
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "quark",
+   "name": "夸克网盘(改ext cookie)",
+   "type": 3,
+   "api": "csp_Quark",
+   "ext": {
+    "pan": "https://example.com/pan-config.json"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "uc",
+   "name": "UC网盘(改ext cookie)",
+   "type": 3,
+   "api": "csp_UC",
+   "ext": {
+    "pan": "https://example.com/pan-config.json"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "ali",
+   "name": "阿里云盘(改ext token)",
+   "type": 3,
+   "api": "csp_Ali",
+   "ext": {
+    "pan": "https://example.com/pan-config.json"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "baidupan",
+   "name": "百度网盘(改ext cookie)",
+   "type": 3,
+   "api": "csp_BaiDuPan",
+   "ext": {
+    "pan": "https://example.com/pan-config.json"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "pan115",
+   "name": "115网盘(改ext cookie)",
+   "type": 3,
+   "api": "csp_Pan115",
+   "ext": {
+    "pan": "https://example.com/pan-config.json"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "pan123",
+   "name": "123云盘(改ext token)",
+   "type": 3,
+   "api": "csp_Pan123",
+   "ext": {
+    "pan": "https://example.com/pan-config.json"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "tianyi",
+   "name": "天翼云盘(改ext cookie)",
+   "type": 3,
+   "api": "csp_TianYi",
+   "ext": {
+    "pan": "https://example.com/pan-config.json"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "xunlei",
+   "name": "迅雷云盘(改ext token)",
+   "type": 3,
+   "api": "csp_XunleiPan",
+   "ext": {
+    "pan": "https://example.com/pan-config.json"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "alist",
+   "name": "AList(改ext)",
+   "type": 3,
+   "api": "csp_AList",
+   "ext": {
+    "server": "https://your-alist.example.com",
+    "username": "",
+    "password": "",
+    "path": "/"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "webdav",
+   "name": "WebDAV(改ext)",
+   "type": 3,
+   "api": "csp_WebDAV",
+   "ext": {
+    "server": "https://your-server.example.com/dav",
+    "username": "",
+    "password": "",
+    "path": "/"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "xbpq",
+   "name": "XBPQ示例(改ext规则)",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": {
+    "主页url": "https://example.com",
+    "分类": "电影$1#剧集$2",
+    "分类url": "https://example.com/show/{cateId}-{catePg}.html",
+    "数组": "<li>&&</li>",
+    "标题": "title=\"&&\"",
+    "图片": "data-original=\"&&\"",
+    "链接": "href=\"&&\"",
+    "副标题": "<span>&&</span>",
+    "搜索url": "https://example.com/search.html?wd={wd}",
+    "线路数组": "<div class=\"tab\">&&</div>",
+    "线路标题": "&&",
+    "播放数组": "<ul class=\"playlist\">&&</ul>",
+    "播放标题": ">&&</a>",
+    "播放链接": "href=\"&&\"",
+    "简介": "<p class=\"desc\">&&</p>"
+   },
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "xpath",
+   "name": "XPath示例(改ext规则)",
+   "type": 3,
+   "api": "csp_XPath",
+   "ext": {
+    "homeUrl": "https://example.com",
+    "cateManual": {
+     "电影": "1",
+     "剧集": "2"
+    },
+    "cateUrl": "https://example.com/show/{cateId}-{catePg}.html",
+    "homeVodNode": "//div[@class='item']",
+    "homeVodName": "//a/@title",
+    "homeVodId": "//a/@href",
+    "homeVodImg": "//img/@src",
+    "homeVodMark": "//span/text()",
+    "cateVodNode": "//div[@class='item']",
+    "cateVodName": "//a/@title",
+    "cateVodId": "//a/@href",
+    "cateVodImg": "//img/@src",
+    "cateVodMark": "//span/text()",
+    "dtUrl": "",
+    "dtNode": "//body",
+    "dtName": "//h1/text()",
+    "dtImg": "//img/@src",
+    "dtDesc": "//p[@class='desc']/text()",
+    "dtFromNode": "//div[@class='tab']",
+    "dtFromName": "/text()",
+    "dtUrlNode": "//ul[@class='playlist']",
+    "dtUrlSubNode": "//a",
+    "dtUrlId": "/@href",
+    "dtUrlName": "/text()",
+    "searchUrl": "https://example.com/search.html?wd={wd}",
+    "scVodNode": "//div[@class='item']",
+    "scVodName": "//a/@title",
+    "scVodId": "//a/@href",
+    "scVodImg": "//img/@src",
+    "scVodMark": "//span/text()"
+   },
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "appysv2",
+   "name": "AppYsV2示例(改ext)",
+   "type": 3,
+   "api": "csp_AppYsV2",
+   "ext": "https://example.com/api.php/app/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "aipan",
+   "name": "AiPan",
+   "type": 3,
+   "api": "csp_AiPan",
+   "ext": {
+    "site": "https://www.aipan.me"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "animegiri",
+   "name": "AnimeGiri",
+   "type": 3,
+   "api": "csp_AnimeGiri",
+   "ext": {
+    "site": "https://girilove.com"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "baiku",
+   "name": "Baiku",
+   "type": 3,
+   "api": "csp_Baiku",
+   "ext": {
+    "site": "https://www.kuleu.com"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "dianyingg",
+   "name": "DianYingG",
+   "type": 3,
+   "api": "csp_DianYingG",
+   "ext": {
+    "site": "https://www.dyg123.net"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "djuu",
+   "name": "Djuu",
+   "type": 3,
+   "api": "csp_Djuu",
+   "ext": {
+    "site": "https://m.djuu.com"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "firstaid",
+   "name": "FirstAid",
+   "type": 3,
+   "api": "csp_FirstAid",
+   "ext": {
+    "site": "https://m.youlai.cn"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "ikanbot",
+   "name": "Ikanbot",
+   "type": 3,
+   "api": "csp_Ikanbot",
+   "ext": {
+    "site": "https://www.douban.com"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "kule",
+   "name": "KuLe",
+   "type": 3,
+   "api": "csp_KuLe",
+   "ext": {
+    "site": "https://www.kuleu.com"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "new6v",
+   "name": "New6v",
+   "type": 3,
+   "api": "csp_New6v",
+   "ext": {
+    "site": "https://www.hao6v.org"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "panta",
+   "name": "PanTa",
+   "type": 3,
+   "api": "csp_PanTa",
+   "ext": {
+    "site": "https://www.leijing1.com"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "panwebshare",
+   "name": "PanWebShare",
+   "type": 3,
+   "api": "csp_PanWebShare",
+   "ext": {
+    "site": "https://www.douban.com"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "panwebsharehj",
+   "name": "PanWebShareHJ",
+   "type": 3,
+   "api": "csp_PanWebShareHJ",
+   "ext": {
+    "site": "https://www.douban.com"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "sou4k",
+   "name": "Sou4K",
+   "type": 3,
+   "api": "csp_Sou4K",
+   "ext": {
+    "site": "https://sou4k.com"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "sports88",
+   "name": "Sports88",
+   "type": 3,
+   "api": "csp_Sports88",
+   "ext": {
+    "site": "https://www.88kanqiu.la"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "tuxiaobei",
+   "name": "TuXiaoBei",
+   "type": 3,
+   "api": "csp_TuXiaoBei",
+   "ext": {
+    "site": "https://bd.tuxiaobei.com"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "woniu",
+   "name": "WoNiu",
+   "type": 3,
+   "api": "csp_WoNiu",
+   "ext": {
+    "site": "https://www.wn4k.com"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "yst",
+   "name": "YST",
+   "type": 3,
+   "api": "csp_YST",
+   "ext": {
+    "site": "https://www.btime.com"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "yun115",
+   "name": "Yun115",
+   "type": 3,
+   "api": "csp_Yun115",
+   "ext": {
+    "site": "https://115.com"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "网盘集合",
+   "name": "网盘集合",
+   "type": 3,
+   "api": "csp_网盘集合",
+   "ext": {
+    "site": "https://pan.quark.cn"
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  }
+ ],
+ "lives": [
+  {
+   "name": "直播",
+   "type": 0,
+   "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
+   "playerType": 1,
+   "ua": "okhttp/3.15",
+   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+   "logo": "https://epg.112114.xyz/logo/{name}.png"
+  }
+ ],
+ "parses": [
+  {
+   "name": "Json聚合",
+   "type": 3,
+   "url": "Demo"
+  }
+ ],
+ "flags": [
+  "youku",
+  "qq",
+  "iqiyi",
+  "qiyi",
+  "letv",
+  "sohu",
+  "tudou",
+  "pptv",
+  "mgtv",
+  "wasu",
+  "bilibili",
+  "renrenmi"
+ ],
+ "ijk": [
+  {
+   "group": "软解码",
+   "options": [
+    {
+     "category": 4,
+     "name": "opensles",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "overlay-format",
+     "value": "842225234"
+    },
+    {
+     "category": 4,
+     "name": "framedrop",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "soundtouch",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "start-on-prepared",
+     "value": "1"
+    },
+    {
+     "category": 1,
+     "name": "http-detect-range-support",
+     "value": "0"
+    },
+    {
+     "category": 1,
+     "name": "fflags",
+     "value": "fastseek"
+    },
+    {
+     "category": 2,
+     "name": "skip_loop_filter",
+     "value": "48"
+    },
+    {
+     "category": 4,
+     "name": "reconnect",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "enable-accurate-seek",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-auto-rotate",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-handle-resolution-change",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-hevc",
+     "value": "0"
+    },
+    {
+     "category": 1,
+     "name": "dns_cache_timeout",
+     "value": "600000000"
+    }
+   ]
+  },
+  {
+   "group": "硬解码",
+   "options": [
+    {
+     "category": 4,
+     "name": "opensles",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "overlay-format",
+     "value": "842225234"
+    },
+    {
+     "category": 4,
+     "name": "framedrop",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "soundtouch",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "start-on-prepared",
+     "value": "1"
+    },
+    {
+     "category": 1,
+     "name": "http-detect-range-support",
+     "value": "0"
+    },
+    {
+     "category": 1,
+     "name": "fflags",
+     "value": "fastseek"
+    },
+    {
+     "category": 2,
+     "name": "skip_loop_filter",
+     "value": "48"
+    },
+    {
+     "category": 4,
+     "name": "reconnect",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "enable-accurate-seek",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-auto-rotate",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-handle-resolution-change",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-hevc",
+     "value": "1"
+    },
+    {
+     "category": 1,
+     "name": "dns_cache_timeout",
+     "value": "600000000"
+    }
+   ]
+  }
+ ],
+ "ads": [
+  "mimg.0c1q0l.cn",
+  "www.googletagmanager.com",
+  "www.google-analytics.com",
+  "mc.usihnbcq.cn",
+  "mg.g1mm3d.cn",
+  "mscs.svaeuzh.cn",
+  "cnzz.hhttm.top",
+  "tp.vinuxhome.com",
+  "cnzz.mmstat.com",
+  "www.baihuillq.com",
+  "s23.cnzz.com",
+  "z3.cnzz.com",
+  "c.cnzz.com",
+  "stj.v1vo.top",
+  "z12.cnzz.com",
+  "img.mosflower.cn",
+  "tips.gamevvip.com",
+  "ehwe.yhdtns.com",
+  "xdn.cqqc3.com",
+  "www.jixunkyy.cn",
+  "sp.chemacid.cn",
+  "hm.baidu.com",
+  "s9.cnzz.com",
+  "z6.cnzz.com",
+  "um.cavuc.com",
+  "mav.mavuz.com",
+  "wofwk.aoidf3.com",
+  "z5.cnzz.com",
+  "xc.hubeijieshikj.cn",
+  "tj.tianwenhu.com",
+  "xg.gars57.cn",
+  "k.jinxiuzhilv.com",
+  "cdn.bootcss.com",
+  "ppl.xunzhuo123.com",
+  "xomk.jiangjunmh.top",
+  "img.xunzhuo123.com",
+  "z1.cnzz.com",
+  "s13.cnzz.com",
+  "xg.huataisangao.cn",
+  "z7.cnzz.com",
+  "xg.huataisangao.cn",
+  "z2.cnzz.com",
+  "s96.cnzz.com",
+  "q11.cnzz.com",
+  "thy.dacedsfa.cn",
+  "xg.whsbpw.cn",
+  "s19.cnzz.com",
+  "z8.cnzz.com",
+  "s4.cnzz.com",
+  "f5w.as12df.top",
+  "ae01.alicdn.com",
+  "www.92424.cn",
+  "k.wudejia.com",
+  "vivovip.mmszxc.top",
+  "qiu.xixiqiu.com",
+  "cdnjs.hnfenxun.com",
+  "cms.qdwght.com"
+ ]
+}
