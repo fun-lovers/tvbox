@@ -1,5 +1,5 @@
 {
- "spider": "https://raw.githubusercontent.com/fun-lovers/tvbox/main/custom_spider.jar;md5;03ec1640a7bad508feabc93840291a14",
+ "spider": "https://raw.githubusercontent.com/fun-lovers/tvbox/main/custom_spider.jar;md5;5fb55a2fcba4fb164e88516e73184307",
  "wallpaper": "",
  "sites": [
   {
@@ -11,6 +11,15 @@
     "site": ""
    },
    "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "PanLogin",
+   "name": "网盘扫码登录",
+   "type": 3,
+   "api": "csp_PanLogin",
+   "searchable": 0,
    "quickSearch": 0,
    "filterable": 0
   },
