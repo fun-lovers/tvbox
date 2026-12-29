@@ -9,16 +9,32 @@
       "url": "https://raw.githubusercontent.com/2hacc/TVBox/main/h/h.json"
     },
     {
+      "name": "2hacc成人仓（代理）",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/2hacc/TVBox/main/h/h.json"
+    },
+    {
       "name": "王二小成人",
       "url": "https://raw.githubusercontent.com/wwb521/live/main/video.json"
+    },
+    {
+      "name": "王二小成人（代理）",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/wwb521/live/main/video.json"
     },
     {
       "name": "zc1230（含18+分类）",
       "url": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/tvbox.json"
     },
     {
+      "name": "zc1230（含18+分类）（代理）",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zc1230/tvbox-py/main/tvbox.json"
+    },
+    {
       "name": "dxyc过滤源（成人源在前）",
       "url": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/%E8%BF%87%E6%BB%A4%E6%BA%90.json"
+    },
+    {
+      "name": "dxyc过滤源（成人源在前）（代理）",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/%E8%BF%87%E6%BB%A4%E6%BA%90.json"
     },
     {
       "name": "tvyuan全量",
@@ -29,8 +45,16 @@
       "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/tvyuan.json"
     },
     {
+      "name": "tvyuan全量（镜像）（代理）",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/58285474/tvbox/main/output/tvyuan.json"
+    },
+    {
       "name": "单仓聚合（含成人）",
       "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/%E5%8D%95%E4%BB%93%E8%81%9A%E5%90%88.json"
+    },
+    {
+      "name": "单仓聚合（含成人）（代理）",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/58285474/tvbox/main/output/%E5%8D%95%E4%BB%93%E8%81%9A%E5%90%88.json"
     }
   ]
 }
