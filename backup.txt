@@ -187,7 +187,7 @@ https://raw.githubusercontent.com/1771245847/TvBox/master/tvbox.txt
 以下镜像地址均实测 200、明文 JSON 可解析，并扫过站名成人关键词。
 ==================================================
 
-【镜像单仓 14 个（duocang.json 已改用原仓地址，dxawi 原仓 404 除外，仍用镜像）】
+【镜像单仓 14 个（duocang.json 中原仓与镜像仓同时保留，dxawi 原仓 404 只有镜像）】
 
 老刘备（镜像）（234 站点 + 3 组直播）
 https://raw.githubusercontent.com/58285474/tvbox/main/output/laoliubei.json
