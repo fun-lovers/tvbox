@@ -1,0 +1,36 @@
+{
+  "urls": [
+    {
+      "name": "我的源",
+      "url": "https://raw.githubusercontent.com/fun-lovers/tvbox/main/tvbox.json"
+    },
+    {
+      "name": "饭太硬",
+      "url": "http://www.xn--sss604efuw.net/tv"
+    },
+    {
+      "name": "肥猫",
+      "url": "https://xn--z7x900a.net/tv"
+    },
+    {
+      "name": "王二小",
+      "url": "https://d.kstore.dev/download/9280/wex.json"
+    },
+    {
+      "name": "QIST自用",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json"
+    },
+    {
+      "name": "东篱",
+      "url": "https://raw.githubusercontent.com/chitue/dongliTV/main/api.json"
+    },
+    {
+      "name": "香雅情",
+      "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json"
+    },
+    {
+      "name": "fswws直播",
+      "url": "https://raw.githubusercontent.com/fswws/tvbox-source/main/tvbox.json"
+    }
+  ]
+}
