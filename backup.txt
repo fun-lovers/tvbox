@@ -1,0 +1,226 @@
+TVBox 单仓地址备份
+整理日期：2026-12-29
+说明：状态为整理当日在 Muse 服务器出口实测结果。标注「连不上」的地址在电视本地网络可能正常；加密/宽松格式的仓只能确认地址存活，仓内站点未逐个核。地址会随维护者更换域名而失效，失效时优先换同名备用地址。
+
+==================================================
+一、已填入多仓 duocang.json（8 个）
+多仓地址：https://raw.githubusercontent.com/fun-lovers/tvbox/main/duocang.json
+==================================================
+
+我的源（126 站点 + 8 组直播，自有源）
+https://raw.githubusercontent.com/fun-lovers/tvbox/main/tvbox.json
+
+饭太硬（地址存活，JPEG 伪装加密格式，仓内未核）
+http://www.xn--sss604efuw.net/tv
+
+肥猫（地址存活，宽松 JSON 格式，仓内未核；原地址 http://肥猫.net/tv）
+https://xn--z7x900a.net/tv
+
+王二小（地址存活，宽松 JSON 格式，仓内未核）
+https://d.kstore.dev/download/9280/wex.json
+
+QIST自用（153 站点 + 5 组直播，明文已核）
+https://raw.githubusercontent.com/qist/tvbox/master/jsm.json
+
+东篱（93 站点 + 12 组直播，明文已核）
+https://raw.githubusercontent.com/chitue/dongliTV/main/api.json
+
+香雅情（48 站点 + 3 组直播，明文已核，配置带注释）
+https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json
+
+fswws直播（25 站点 + 29 路直播，明文已核）
+https://raw.githubusercontent.com/fswws/tvbox-source/main/tvbox.json
+
+==================================================
+二、验证存活、未填入多仓（备用）
+==================================================
+
+QIST潇洒（111 站点 + 1 组直播，明文已核）
+https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/api.json
+
+王二小官网（99 站点 + 2 组直播，明文已核；与多仓里的 kstore 地址是同一维护者）
+http://tvbox.王二小放牛娃.top
+
+俊佬（24 站点 + 2 组直播，明文已核）
+http://home.jundie.top:81/top98.json
+
+老刘备（地址存活，配置带注释/相对路径 jar，仓内未核）
+https://raw.liucn.cc/box/m.json
+
+4K小盒子（地址存活，宽松 JSON 格式，仓内未核）
+http://xhztv.top/4k.json
+
+1771245847（地址存活，加密格式，仓内未核；搜索结果标注 16 站点）
+https://raw.githubusercontent.com/1771245847/TvBox/master/tvbox.json
+
+摸鱼儿（地址存活，加密格式，仓内未核）
+http://我不是.摸鱼儿.com
+
+饭太硬.net（地址存活，与多仓里的饭太硬同大小，疑似同一配置）
+http://www.饭太硬.net/tv
+
+肥猫.com（地址有响应，内容很小，疑似跳转页，未确认可用）
+http://肥猫.com
+
+fswws仅直播（0 站点 + 10 路直播，明文已核）
+https://raw.githubusercontent.com/fswws/tvbox-source/main/live.json
+
+==================================================
+三、整理当日我这边连不上或失效（保留备查，电视本地可再试）
+==================================================
+
+小马（连接超时）
+https://szyyds.cn/tv/x.json
+
+小盒子单仓（连接被断开）
+http://xhztv.top/xhz
+
+noimank（连接超时）
+https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json
+
+小米（连接超时）
+https://www.mpanso.com/%E5%B0%8F%E7%B1%B3/DEMO.json
+
+小米备用（连不上）
+https://www.tangsan.fun/tv
+
+潇洒 PizazzGY（404，已失效）
+https://raw.githubusercontent.com/PizazzGY/TVBox/main/api.json
+
+FongMi 示例（404，已失效）
+https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/demo.json
+
+Easy（连不上）
+https://15318.kstore.space/easytv.jpg
+
+嗷呜线路（连不上）
+https://9763.kstore.vip/aowu.json
+
+盒子迷（连不上）
+https://盒子迷.top/禁止贩卖
+
+小何线路（连不上）
+https://jihulab.com/z-blog/xh2/-/raw/main/t.json
+
+无名（连不上）
+https://6800.kstore.vip/fish.json
+
+毒盒（连不上）
+https://xn--8owq8u.com/tv/
+
+动漫城（连不上）
+https://www.yingm.cc/dm/dm.json
+
+王二小新接口（连不上）
+https://9280.kstore.vip/newwex.json
+
+菜妮丝（连不上）
+https://tv.菜妮丝.top
+
+运输车（连不上）
+https://weixine.net/ysc.json
+
+dxawi（连不上）
+https://dxawi.github.io/0/0.json
+
+小苹果（连不上）
+https://bitbucket.org/xduo/duoapi/raw/master/xpg.json
+
+欧歌（连不上）
+https://xn--anna-wn6lw489o.v.nxog.top/m/
+
+喵影视（连接被断开）
+http://www.meowtv.vip/tvbox.json
+
+OK（连接被断开）
+http://ok321.top/ok
+
+饭太硬.com（连不上）
+http://www.饭太硬.com/tv
+
+网络接口 wmz（连不上）
+https://8815.kstore.vip/tvbox/wmz
+
+vox（超时）
+http://rihou.cc:88/demo.php
+
+==================================================
+四、搜索结果里出现、未逐个验证的备用地址
+==================================================
+
+饭太硬备用1
+http://www.饭太硬.art/tv
+
+饭太硬备用2
+http://fty.xxooo.cf/tv
+
+饭太硬备用3
+http://fty.888484.xyz/tv
+
+饭太硬备用4
+http://fty.333232.xyz/tv
+
+欧歌单仓（另一域名）
+https://xn--jory77o.v.nxog.top/m
+
+欧歌多仓（注意：这是多仓地址，不是单仓）
+http://tv.nxog.top
+
+欧歌备用
+http://tv.nxog.top/m/
+
+讴歌（带参数地址）
+https://xn--tkh-mf3g9f.v.nxog.top/m/111.php?ou=公众号欧歌app&mz=index&jar=index&123&b=欧歌tkh
+
+小米（gh-proxy 镜像）
+https://gh-proxy.org/raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json
+
+zc1230 Python 源（仓库说明含 18+ 分类，未填入多仓，慎用）
+https://raw.githubusercontent.com/zc1230/tvbox-py/main/tvbox.json
+
+1771245847 多仓（注意：这是多仓地址，不是单仓）
+https://raw.githubusercontent.com/1771245847/TvBox/master/tvbox.txt
+
+==================================================
+五、聚合镜像仓库备查（58285474/tvbox，定时镜像各家单仓）
+说明：该仓库声明部分配置纯自用；以下为搜索结果中出现的镜像地址，未逐个验证。
+==================================================
+
+多仓订阅（镜像版）
+https://raw.githubusercontent.com/58285474/tvbox/main/output/多仓订阅.json
+
+单仓聚合（所有源合并）
+https://raw.githubusercontent.com/58285474/tvbox/main/output/单仓聚合.json
+
+饭太硬镜像
+https://raw.githubusercontent.com/58285474/tvbox/main/output/fantaiying.json
+
+肥猫镜像
+https://raw.githubusercontent.com/58285474/tvbox/main/output/feimao.json
+
+王二小镜像
+https://raw.githubusercontent.com/58285474/tvbox/main/output/wangerxiao.json
+
+老刘备镜像
+https://raw.githubusercontent.com/58285474/tvbox/main/output/laoliubei.json
+
+小马镜像
+https://raw.githubusercontent.com/58285474/tvbox/main/output/xiaoma.json
+
+讴歌镜像
+https://raw.githubusercontent.com/58285474/tvbox/main/output/ouge.json
+
+Easy镜像
+https://raw.githubusercontent.com/58285474/tvbox/main/output/easy.json
+
+小盒子单仓镜像
+https://raw.githubusercontent.com/58285474/tvbox/main/output/xiaohezi.json
+
+盒子迷镜像
+https://raw.githubusercontent.com/58285474/tvbox/main/output/hezimi.json
+
+小何镜像
+https://raw.githubusercontent.com/58285474/tvbox/main/output/xiaohe.json
+
+FongMi专版镜像
+https://raw.githubusercontent.com/58285474/tvbox/main/output/fongmi.json
