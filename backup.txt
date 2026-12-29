@@ -264,3 +264,33 @@ https://raw.githubusercontent.com/58285474/tvbox/main/output/tinghao.json
 
 多仓订阅（urls 多仓 20 条，非单仓，未加入）
 https://raw.githubusercontent.com/58285474/tvbox/main/output/多仓订阅.json
+
+==================================================
+六、成人多仓 adult.json（2026-12-29 新增，与主多仓分开）
+成人多仓地址：https://raw.githubusercontent.com/fun-lovers/tvbox/main/adult.json
+说明：以下单仓实测状态为整理当日在 Muse 服务器出口结果。
+==================================================
+
+伦理接口（65 站点 + 2 组直播，明文已核）
+http://47.96.82.41:5188/rose/18/xgg.json
+
+2hacc成人仓（125 站点 + 1 组直播，明文已核）
+https://raw.githubusercontent.com/2hacc/TVBox/main/h/h.json
+
+王二小成人（12 站点 + 1 组直播，明文已核）
+https://raw.githubusercontent.com/wwb521/live/main/video.json
+
+zc1230（含18+分类）（184 站点，py 源，明文已核）
+https://raw.githubusercontent.com/zc1230/tvbox-py/main/tvbox.json
+
+dxyc过滤源（成人源在前）（862 站点，含失效源，明文已核）
+https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/%E8%BF%87%E6%BB%A4%E6%BA%90.json
+
+tvyuan全量（原仓我这边连不上）
+https://tv.cc0cd.cc.cd/
+
+tvyuan全量（镜像）（1239 站点，含成人站，明文已核）
+https://raw.githubusercontent.com/58285474/tvbox/main/output/tvyuan.json
+
+单仓聚合（含成人）（2831 站点，明文已核）
+https://raw.githubusercontent.com/58285474/tvbox/main/output/单仓聚合.json
