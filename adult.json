@@ -55,6 +55,18 @@
     {
       "name": "单仓聚合（含成人）（代理）",
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/58285474/tvbox/main/output/%E5%8D%95%E4%BB%93%E8%81%9A%E5%90%88.json"
+    },
+    {
+      "name": "catcr",
+      "url": "https://raw.githubusercontent.com/supermeguo/BoxRes/main/Myuse/catcr.json"
+    },
+    {
+      "name": "catcr（代理）",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/supermeguo/BoxRes/main/Myuse/catcr.json"
+    },
+    {
+      "name": "Clun-fun",
+      "url": "https://clun.top/fun.json"
     }
   ]
 }

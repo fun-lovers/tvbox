@@ -294,3 +294,9 @@ https://raw.githubusercontent.com/58285474/tvbox/main/output/tvyuan.json
 
 单仓聚合（含成人）（2831 站点，明文已核）
 https://raw.githubusercontent.com/58285474/tvbox/main/output/单仓聚合.json
+
+catcr（71 站点 + 6 组直播，明文已核；adult.json 中另有 gh-proxy.com 代理条目）
+https://raw.githubusercontent.com/supermeguo/BoxRes/main/Myuse/catcr.json
+
+Clun-fun（我这边出口返回 403，电视本地待实测；非 GitHub 地址，无 gh-proxy 代理）
+https://clun.top/fun.json
