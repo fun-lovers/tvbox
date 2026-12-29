@@ -31,6 +31,62 @@
     {
       "name": "fswws直播",
       "url": "https://raw.githubusercontent.com/fswws/tvbox-source/main/tvbox.json"
+    },
+    {
+      "name": "老刘备（镜像）",
+      "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/laoliubei.json"
+    },
+    {
+      "name": "小马（镜像）",
+      "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/xiaoma.json"
+    },
+    {
+      "name": "讴歌（镜像）",
+      "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/ouge.json"
+    },
+    {
+      "name": "Easy（镜像）",
+      "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/easy.json"
+    },
+    {
+      "name": "4K小盒子（镜像）",
+      "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/4k.json"
+    },
+    {
+      "name": "小盒子单仓（镜像）",
+      "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/xiaohezi.json"
+    },
+    {
+      "name": "嗷呜线路（镜像）",
+      "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/aowu.json"
+    },
+    {
+      "name": "盒子迷（镜像）",
+      "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/hezimi.json"
+    },
+    {
+      "name": "dxawi（镜像）",
+      "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/dxawi.json"
+    },
+    {
+      "name": "小何线路（镜像）",
+      "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/xiaohe.json"
+    },
+    {
+      "name": "QIST潇洒（镜像）",
+      "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/qist-xiaosa.json"
+    },
+    {
+      "name": "无名（镜像）",
+      "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/fish.json"
+    },
+    {
+      "name": "noimank（镜像）",
+      "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/noimank.json"
+    },
+    {
+      "name": "FongMi专版（镜像）",
+      "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/fongmi.json"
     }
   ]
 }

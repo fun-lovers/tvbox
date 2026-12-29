@@ -182,45 +182,85 @@ https://raw.githubusercontent.com/zc1230/tvbox-py/main/tvbox.json
 https://raw.githubusercontent.com/1771245847/TvBox/master/tvbox.txt
 
 ==================================================
-五、聚合镜像仓库备查（58285474/tvbox，定时镜像各家单仓）
-说明：该仓库声明部分配置纯自用；以下为搜索结果中出现的镜像地址，未逐个验证。
+五、聚合镜像仓库解析结果（58285474/tvbox，2026-12-29 实测）
+说明：镜像仓库每 6 小时自动更新，status 显示 2026-12-29 09:07 更新成功 20/20（讴歌、dxawi 为缓存）。
+以下镜像地址均实测 200、明文 JSON 可解析，并扫过站名成人关键词。
 ==================================================
 
-多仓订阅（镜像版）
-https://raw.githubusercontent.com/58285474/tvbox/main/output/多仓订阅.json
+【已加入 duocang.json 的镜像单仓 14 个】
 
-单仓聚合（所有源合并）
-https://raw.githubusercontent.com/58285474/tvbox/main/output/单仓聚合.json
-
-饭太硬镜像
-https://raw.githubusercontent.com/58285474/tvbox/main/output/fantaiying.json
-
-肥猫镜像
-https://raw.githubusercontent.com/58285474/tvbox/main/output/feimao.json
-
-王二小镜像
-https://raw.githubusercontent.com/58285474/tvbox/main/output/wangerxiao.json
-
-老刘备镜像
+老刘备（镜像）（234 站点 + 3 组直播）
 https://raw.githubusercontent.com/58285474/tvbox/main/output/laoliubei.json
 
-小马镜像
+小马（镜像）（62 站点 + 10 组直播）
 https://raw.githubusercontent.com/58285474/tvbox/main/output/xiaoma.json
 
-讴歌镜像
+讴歌（镜像）（12 站点 + 2 组直播，镜像为缓存版）
 https://raw.githubusercontent.com/58285474/tvbox/main/output/ouge.json
 
-Easy镜像
+Easy（镜像）（124 站点 + 3 组直播）
 https://raw.githubusercontent.com/58285474/tvbox/main/output/easy.json
 
-小盒子单仓镜像
+4K小盒子（镜像）（53 站点 + 2 组直播）
+https://raw.githubusercontent.com/58285474/tvbox/main/output/4k.json
+
+小盒子单仓（镜像）（123 站点 + 1 组直播）
 https://raw.githubusercontent.com/58285474/tvbox/main/output/xiaohezi.json
 
-盒子迷镜像
+嗷呜线路（镜像）（88 站点 + 7 组直播）
+https://raw.githubusercontent.com/58285474/tvbox/main/output/aowu.json
+
+盒子迷（镜像）（29 站点 + 5 组直播）
 https://raw.githubusercontent.com/58285474/tvbox/main/output/hezimi.json
 
-小何镜像
+dxawi（镜像）（48 站点 + 4 组直播，镜像为缓存版）
+https://raw.githubusercontent.com/58285474/tvbox/main/output/dxawi.json
+
+小何线路（镜像）（72 站点 + 1 组直播）
 https://raw.githubusercontent.com/58285474/tvbox/main/output/xiaohe.json
 
-FongMi专版镜像
+QIST潇洒（镜像）（111 站点 + 1 组直播）
+https://raw.githubusercontent.com/58285474/tvbox/main/output/qist-xiaosa.json
+
+无名（镜像）（100 站点 + 1 组直播）
+https://raw.githubusercontent.com/58285474/tvbox/main/output/fish.json
+
+noimank（镜像）（64 站点 + 1 组直播）
+https://raw.githubusercontent.com/58285474/tvbox/main/output/noimank.json
+
+FongMi专版（镜像）（43 站点）
 https://raw.githubusercontent.com/58285474/tvbox/main/output/fongmi.json
+
+【与多仓已有仓重复、作备用镜像 5 个】
+
+饭太硬镜像（49 站点 + 5 组直播）
+https://raw.githubusercontent.com/58285474/tvbox/main/output/fantaiying.json
+
+肥猫镜像（43 站点 + 1 组直播）
+https://raw.githubusercontent.com/58285474/tvbox/main/output/feimao.json
+
+王二小镜像（99 站点 + 2 组直播）
+https://raw.githubusercontent.com/58285474/tvbox/main/output/wangerxiao.json
+
+QIST自用镜像（153 站点 + 5 组直播）
+https://raw.githubusercontent.com/58285474/tvbox/main/output/qist.json
+
+东篱镜像（93 站点 + 12 组直播）
+https://raw.githubusercontent.com/58285474/tvbox/main/output/dongli.json
+
+【未加入及原因】
+
+tvyuan全量（1239 站点，含 12 个成人站，未加入）
+https://raw.githubusercontent.com/58285474/tvbox/main/output/tvyuan.json
+
+单仓聚合（2831 站点全合并，含成人站，未加入）
+https://raw.githubusercontent.com/58285474/tvbox/main/output/单仓聚合.json
+
+拾光（urls 多仓 54 条，非单仓，未加入）
+https://raw.githubusercontent.com/58285474/tvbox/main/output/shiguang.json
+
+挺好（urls 多仓 32 条，非单仓，未加入）
+https://raw.githubusercontent.com/58285474/tvbox/main/output/tinghao.json
+
+多仓订阅（urls 多仓 20 条，非单仓，未加入）
+https://raw.githubusercontent.com/58285474/tvbox/main/output/多仓订阅.json
