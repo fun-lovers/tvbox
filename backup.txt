@@ -300,3 +300,10 @@ https://raw.githubusercontent.com/supermeguo/BoxRes/main/Myuse/catcr.json
 
 Clun-fun（我这边出口返回 403，电视本地待实测；非 GitHub 地址，无 gh-proxy 代理）
 https://clun.top/fun.json
+
+==================================================
+七、zc1230 py源干净版（2026-12-30 新增，已去掉 18+ 源）
+==================================================
+
+zc1230 py源（干净版118站）（影视99/直播6/短剧6/网盘6/动漫1；duocang.json 中另有 gh-proxy.com 代理条目；含18+的原版在成人多仓）
+https://raw.githubusercontent.com/fun-lovers/tvbox/main/tvbox-py.json

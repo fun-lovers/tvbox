@@ -1,0 +1,1067 @@
+{
+  "spider": "",
+  "sites": [
+    {
+      "key": "py_src_ddc02850",
+      "name": "[影视]麦田影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E9%BA%A6%E7%94%B0%E5%BD%B1%E9%99%A2.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_c9117b63",
+      "name": "[影视]共青春影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E5%85%B1%E9%9D%92%E6%98%A5%E5%BD%B1%E9%99%A2.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_c8bcf309",
+      "name": "[影视]映像星球",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E6%98%A0%E5%83%8F%E6%98%9F%E7%90%83.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_TV_7658f83f",
+      "name": "[影视]凡客TV",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E5%87%A1%E5%AE%A2TV.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_45ef24e6",
+      "name": "[影视]剧踪影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E5%89%A7%E8%B8%AA%E5%BD%B1%E9%99%A2.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_e0292ae6",
+      "name": "[影视]片库",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E7%89%87%E5%BA%93.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_440f47b1",
+      "name": "[影视]剧踪影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E5%89%A7%E8%B8%AA%E5%BD%B1%E9%99%A2.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_ae974613",
+      "name": "[影视]云播",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E4%BA%91%E6%92%AD.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_3dc73b77",
+      "name": "[影视]影视大全",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E5%BD%B1%E8%A7%86%E5%A4%A7%E5%85%A8.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_TV_0a674ee4",
+      "name": "[影视]洛雪TV",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E6%B4%9B%E9%9B%AATV.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_TV_5d988600",
+      "name": "[影视]云播TV",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E4%BA%91%E6%92%ADTV.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_f9650dbd",
+      "name": "[影视]爱追剧",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E7%88%B1%E8%BF%BD%E5%89%A7.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_9df4ed08",
+      "name": "[影视]毒舌电影",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E6%AF%92%E8%88%8C%E7%94%B5%E5%BD%B1.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_e9439521",
+      "name": "[影视]金牌影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E9%87%91%E7%89%8C%E5%BD%B1%E9%99%A2.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_5a4ba170",
+      "name": "[影视]拾光影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E6%8B%BE%E5%85%89%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_7dac82b7",
+      "name": "[影视]看看记",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E7%9C%8B%E7%9C%8B%E8%AE%B0.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_AI_b6897769",
+      "name": "[影视]懂片帝AI",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E6%87%82%E7%89%87%E5%B8%9DAI.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_AI_fb83f9b9",
+      "name": "[影视]找剧AI",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E6%89%BE%E5%89%A7AI.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_0e49380a",
+      "name": "[影视]西瓜",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E8%A5%BF%E7%93%9C.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_5ddcf0ba",
+      "name": "[影视]看剧么",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E7%9C%8B%E5%89%A7%E4%B9%88.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_8d770604",
+      "name": "[影视]壳儿",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E5%A3%B3%E5%84%BF.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_056cd733",
+      "name": "[影视]大黄鸭影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E5%A4%A7%E9%BB%84%E9%B8%AD%E5%BD%B1%E9%99%A2.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_52_67a36cd4",
+      "name": "[影视]52影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/52%E5%BD%B1%E9%99%A2.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_6e85d3e4",
+      "name": "[影视]一起看",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E4%B8%80%E8%B5%B7%E7%9C%8B.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_ptt_bee723ce",
+      "name": "[影视]ptt个人镜像站",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/ptt%E4%B8%AA%E4%BA%BA%E9%95%9C%E5%83%8F%E7%AB%99.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_63abf82b",
+      "name": "[影视]番茄酱",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E7%95%AA%E8%8C%84%E9%85%B1.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_8677347b",
+      "name": "[影视]多聚",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E5%A4%9A%E8%81%9A.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_3cefc9c2",
+      "name": "[影视]金牌影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E1%B5%80%E2%81%B4%E9%87%91%E7%89%8C%E5%BD%B1%E9%99%A2.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_1b48f10c",
+      "name": "[影视]爱电影",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E1%B5%80%E2%81%B4%E7%88%B1%E7%94%B5%E5%BD%B1.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_2a8c56db",
+      "name": "[影视]极速追剧",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E1%B5%80%E2%81%B4%E6%9E%81%E9%80%9F%E8%BF%BD%E5%89%A7.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_73ad4c57",
+      "name": "[影视]新视觉影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E1%B5%80%E2%81%B4%E6%96%B0%E8%A7%86%E8%A7%89%E5%BD%B1%E9%99%A2.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_52c9349f",
+      "name": "[影视]星辰影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E1%B5%80%E2%81%B4%E6%98%9F%E8%BE%B0%E5%BD%B1%E9%99%A2.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_bacb46d8",
+      "name": "[影视]巨量资源",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E1%B5%80%E2%81%B4%E5%B7%A8%E9%87%8F%E8%B5%84%E6%BA%90.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_4a2928f7",
+      "name": "[影视]山水影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E1%B5%80%E2%81%B4%E5%B1%B1%E6%B0%B4%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_AI_8501399d",
+      "name": "[影视]搜剧AI",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E1%B5%80%E2%81%B4%E6%90%9C%E5%89%A7AI.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_39c3f274",
+      "name": "[影视]新云帧享",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E1%B5%80%E2%81%B4%E6%96%B0%E4%BA%91%E5%B8%A7%E4%BA%AB.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_cd8cba1a",
+      "name": "[影视]剧踪",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E1%B5%80%E2%81%B4%E5%89%A7%E8%B8%AA.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_2d5b638b",
+      "name": "[影视]厂长影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E1%B5%80%E2%81%B4%E5%8E%82%E9%95%BF%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_4K_5277d2ba",
+      "name": "[影视]咖啡4K",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E1%B5%80%E2%81%B4%E5%92%96%E5%95%A14K.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_VSZN_6822dba4",
+      "name": "[影视]VS影院@ZN版",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E1%B5%80%E2%81%B4VS%E5%BD%B1%E9%99%A2%40ZN%E7%89%88.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_52vod_8c91fc22",
+      "name": "[影视]52vod",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E1%B5%80%E2%81%B452vod.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_iKanPP_e12f730f",
+      "name": "[影视]iKanPP 爱看片片",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/iKanPP%20%E7%88%B1%E7%9C%8B%E7%89%87%E7%89%87.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_d098c3c9",
+      "name": "[影视]高清点播",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E9%AB%98%E6%B8%85%E7%82%B9%E6%92%AD.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_4902ccd7",
+      "name": "[影视]青蛙影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E9%9D%92%E8%9B%99%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_99d43ad5",
+      "name": "[影视]非凡资源",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E9%9D%9E%E5%87%A1%E8%B5%84%E6%BA%90.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_7980008a",
+      "name": "[影视]飞快影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E9%A3%9E%E5%BF%AB%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_f1ffca78",
+      "name": "[影视]采集之王",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E9%87%87%E9%9B%86%E4%B9%8B%E7%8E%8B.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_e0f292a1",
+      "name": "[影视]采集之王自用",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E9%87%87%E9%9B%86%E4%B9%8B%E7%8E%8B%E8%87%AA%E7%94%A8.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_18a96529",
+      "name": "[影视]蝶卡影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E8%9D%B6%E5%8D%A1%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_2d74157f",
+      "name": "[影视]视觉影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E8%A7%86%E8%A7%89%E5%BD%B1%E9%99%A2.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_5588ed09",
+      "name": "[影视]看看剧",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E7%9C%8B%E7%9C%8B%E5%89%A7.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_4k_1a9cfd9e",
+      "name": "[影视]移动4k网盘",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E7%A7%BB%E5%8A%A84k%E7%BD%91%E7%9B%98.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_626eed9e",
+      "name": "[影视]耐看点播",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E8%80%90%E7%9C%8B%E7%82%B9%E6%92%AD.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_99a61ad1",
+      "name": "[影视]百度影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E7%99%BE%E5%BA%A6%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_19AI_f152ac5e",
+      "name": "[影视]看剧19AI",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E7%9C%8B%E5%89%A719AI.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_AI_636c27b2",
+      "name": "[影视]看剧AI",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E7%9C%8B%E5%89%A7AI.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_acf8c5b7",
+      "name": "[影视]看剧影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E7%9C%8B%E5%89%A7%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_e7af50cd",
+      "name": "[影视]看客影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E7%9C%8B%E5%AE%A2%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_1e809cf1",
+      "name": "[影视]看戏影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E7%9C%8B%E6%88%8F%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_cc782412",
+      "name": "[影视]爱影视大全",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E7%88%B1%E5%BD%B1%E8%A7%86%E5%A4%A7%E5%85%A8.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_a6c3fa0c",
+      "name": "[影视]爱看机器人",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E7%88%B1%E7%9C%8B%E6%9C%BA%E5%99%A8%E4%BA%BA.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_93aef25c",
+      "name": "[影视]独播库",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E7%8B%AC%E6%92%AD%E5%BA%93.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_39774558",
+      "name": "[影视]欣欣影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E6%AC%A3%E6%AC%A3%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_b8d3a67b",
+      "name": "[影视]极速追剧",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E6%9E%81%E9%80%9F%E8%BF%BD%E5%89%A7.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_f47a3873",
+      "name": "[影视]影视天下",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E5%BD%B1%E8%A7%86%E5%A4%A9%E4%B8%8B.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_AI_bafd6399",
+      "name": "[影视]搜剧AI",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E6%90%9C%E5%89%A7AI.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_57b98d27",
+      "name": "[影视]无水印资源",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E6%97%A0%E6%B0%B4%E5%8D%B0%E8%B5%84%E6%BA%90.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_3adfb217",
+      "name": "[影视]影视大全",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E5%BD%B1%E8%A7%86%E5%A4%A7%E5%85%A8.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_893712a1",
+      "name": "[影视]影视大集合",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E5%BD%B1%E8%A7%86%E5%A4%A7%E9%9B%86%E5%90%88.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_74f85029",
+      "name": "[影视]好剧屋影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E5%A5%BD%E5%89%A7%E5%B1%8B%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_cc2b7cb1",
+      "name": "[影视]小蜜蜂影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E5%B0%8F%E8%9C%9C%E8%9C%82%E5%BD%B1%E9%99%A2.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_6fae0649",
+      "name": "[影视]峰仔影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E5%B3%B0%E4%BB%94%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_b66454b7",
+      "name": "[影视]开端影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E5%BC%80%E7%AB%AF%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_f710aa86",
+      "name": "[影视]天龙影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E5%A4%A9%E9%BE%99%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_55973b8b",
+      "name": "[影视]多多影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E5%A4%9A%E5%A4%9A%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_6c115390",
+      "name": "[影视]央视节目",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E5%A4%AE%E8%A7%86%E8%8A%82%E7%9B%AE.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_a4d0effa",
+      "name": "[影视]四虎影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E5%9B%9B%E8%99%8E%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_47c09778",
+      "name": "[影视]厂长影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E5%8E%82%E9%95%BF%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_10e23463",
+      "name": "[影视]咕噜影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E5%92%95%E5%99%9C%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_97a366f0",
+      "name": "[影视]六六大片网",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E5%85%AD%E5%85%AD%E5%A4%A7%E7%89%87%E7%BD%91.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_9d7ddcde",
+      "name": "[影视]初见影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E5%88%9D%E8%A7%81%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_c4bb710a",
+      "name": "[影视]剧圈影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E5%89%A7%E5%9C%88%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_888cdb99",
+      "name": "[影视]努努影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E5%8A%AA%E5%8A%AA%E5%BD%B1%E9%99%A2.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_7002a49b",
+      "name": "[影视]午夜影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E5%8D%88%E5%A4%9C%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_c7950552",
+      "name": "[影视]华数影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E5%8D%8E%E6%95%B0%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_9611ed56",
+      "name": "[影视]云朵视频",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E4%BA%91%E6%9C%B5%E8%A7%86%E9%A2%91.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_a19d97af",
+      "name": "[影视]兔岛影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E5%85%94%E5%B2%9B%E5%BD%B1%E9%99%A2.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_cf867a3c",
+      "name": "[影视]八戒影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E5%85%AB%E6%88%92%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_ec675c4f",
+      "name": "[影视]六九影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E5%85%AD%E4%B9%9D%E5%BD%B1%E9%99%A2.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_vip_d533533d",
+      "name": "[影视]vip影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5Dvip%E5%BD%B1%E9%99%A2.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_a8461396",
+      "name": "[影视]三五电影",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E4%B8%89%E4%BA%94%E7%94%B5%E5%BD%B1.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_YYJC_b73842ae",
+      "name": "[影视]YYJC影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5DYYJC%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_156d6f94",
+      "name": "[影视]一起影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E4%B8%80%E8%B5%B7%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_BT_640d1a46",
+      "name": "[影视]两个BT影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E4%B8%A4%E4%B8%AABT%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_X_32ff5233",
+      "name": "[影视]X影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5DX%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_37_bad6988b",
+      "name": "[影视]37电影网",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D37%E7%94%B5%E5%BD%B1%E7%BD%91.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_55_0f2fe8e2",
+      "name": "[影视]55影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D55%E5%BD%B1%E9%99%A2.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_6v_96d32386",
+      "name": "[影视]6v磁力电影",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D6v%E7%A3%81%E5%8A%9B%E7%94%B5%E5%BD%B1.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_dc5ff325",
+      "name": "[影视]半月",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E1%B5%80%E2%81%B4%E5%8D%8A%E6%9C%88.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_fb249119",
+      "name": "[动漫]动漫共和国",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%8A%A8%E6%BC%AB/%E5%8A%A8%E6%BC%AB%E5%85%B1%E5%92%8C%E5%9B%BD.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_f5a31027",
+      "name": "[直播]蜘蛛直播",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E7%9B%B4%E6%92%AD/%E8%9C%98%E8%9B%9B%E7%9B%B4%E6%92%AD.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_DJ_b36406d6",
+      "name": "[直播]皮狗DJ站",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E7%9B%B4%E6%92%AD/%E7%9A%AE%E7%8B%97DJ%E7%AB%99.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_2ba850d0",
+      "name": "[直播]聚合平台",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E7%9B%B4%E6%92%AD/%E8%81%9A%E5%90%88%E5%B9%B3%E5%8F%B0.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_8ac30edd",
+      "name": "[直播]摔角网",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E7%9B%B4%E6%92%AD/%E6%91%94%E8%A7%92%E7%BD%91.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_11d8baeb",
+      "name": "[直播]央视频",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E7%9B%B4%E6%92%AD/%E1%B5%80%E2%81%B4%E5%A4%AE%E8%A7%86%E9%A2%91.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_cctv_d18b31df",
+      "name": "[直播]cctv",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E7%9B%B4%E6%92%AD/cctv.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_c4f2723e",
+      "name": "[短剧]果果短剧",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E7%9F%AD%E5%89%A7/%E6%9E%9C%E6%9E%9C%E7%9F%AD%E5%89%A7.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_e9f9d04f",
+      "name": "[短剧]樱花漫剧",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E7%9F%AD%E5%89%A7/%E6%A8%B1%E8%8A%B1%E6%BC%AB%E5%89%A7.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_d2dcfdac",
+      "name": "[短剧]红果短剧播放重构版",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E7%9F%AD%E5%89%A7/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7%E6%92%AD%E6%94%BE%E9%87%8D%E6%9E%84%E7%89%88.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_a6ce0628",
+      "name": "[短剧]红果弹窗登录版",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E7%9F%AD%E5%89%A7/%E7%BA%A2%E6%9E%9C%E5%BC%B9%E7%AA%97%E7%99%BB%E5%BD%95%E7%89%88.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_0b0fea59",
+      "name": "[短剧]黑桃短剧",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E7%9F%AD%E5%89%A7/%E9%BB%91%E6%A1%83%E7%9F%AD%E5%89%A7.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_AnyShortZN_73c81cdf",
+      "name": "[短剧]AnyShort@ZN版",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E7%9F%AD%E5%89%A7/%E1%B5%80%E2%81%B4AnyShort%40ZN%E7%89%88.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_a887c5f3",
+      "name": "[网盘]欧歌免登录夸克",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E7%BD%91%E7%9B%98/%E6%AC%A7%E6%AD%8C%E5%85%8D%E7%99%BB%E5%BD%95%E5%A4%B8%E5%85%8B.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_68a9ef26",
+      "name": "[网盘]花卷免登录夸克",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E7%BD%91%E7%9B%98/%E8%8A%B1%E5%8D%B7%E5%85%8D%E7%99%BB%E5%BD%95%E5%A4%B8%E5%85%8B.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_4468fadd",
+      "name": "[网盘]虎斑免登录夸克",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E7%BD%91%E7%9B%98/%E8%99%8E%E6%96%91%E5%85%8D%E7%99%BB%E5%BD%95%E5%A4%B8%E5%85%8B.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_82e88824",
+      "name": "[网盘]木偶免登录夸克",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E7%BD%91%E7%9B%98/%E6%9C%A8%E5%81%B6%E5%85%8D%E7%99%BB%E5%BD%95%E5%A4%B8%E5%85%8B.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_175b1ad5",
+      "name": "[网盘]玩偶免登录夸克",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E7%BD%91%E7%9B%98/%E7%8E%A9%E5%81%B6%E5%85%8D%E7%99%BB%E5%BD%95%E5%A4%B8%E5%85%8B.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_8f8816f0",
+      "name": "[网盘]多多免登录夸克",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E7%BD%91%E7%9B%98/%E5%A4%9A%E5%A4%9A%E5%85%8D%E7%99%BB%E5%BD%95%E5%A4%B8%E5%85%8B.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  ]
+}

@@ -183,6 +183,14 @@
     {
       "name": "FongMi专版（镜像）",
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/58285474/tvbox/main/output/fongmi.json"
+    },
+    {
+      "name": "zc1230 py源（干净版118站）",
+      "url": "https://raw.githubusercontent.com/fun-lovers/tvbox/main/tvbox-py.json"
+    },
+    {
+      "name": "zc1230 py源（干净版118站）（代理）",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fun-lovers/tvbox/main/tvbox-py.json"
     }
   ]
 }
